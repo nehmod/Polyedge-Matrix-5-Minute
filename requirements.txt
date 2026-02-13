@@ -1,0 +1,23 @@
+# System Requirements
+Node.js >= 18.0.0
+npm >= 9.0.0
+
+# Core Framework
+react
+react-dom
+vite
+typescript
+
+# UI & Visualization
+tailwindcss
+lucide-react (Icons)
+recharts (Charting)
+
+# Data Handling
+# Native Fetch API (no axios required)
+# Native WebSocket API
+
+# Build Tools
+@vitejs/plugin-react
+autoprefixer
+postcss

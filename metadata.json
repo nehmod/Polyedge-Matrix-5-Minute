@@ -1,0 +1,5 @@
+{
+  "name": "PolyAssist Real-Time Dashboard 5m market",
+  "description": "A sophisticated real-time trading dashboard for Polymarket BTC 15-minute Up/Down markets, featuring technical indicators, regime detection, and an edge-based recommendation engine.",
+  "requestFramePermissions": []
+}
